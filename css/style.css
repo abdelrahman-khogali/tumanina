@@ -1,0 +1,891 @@
+
+body{
+    background-color: #121c21; 
+ margin:0;
+overflow-x:hidden;
+
+
+}
+
+.headers{
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    width: 90%;
+    top: 0;
+background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+backdrop-filter: blur(10px);
+;
+border-radius: 20px;
+border:1px solid rgba(255, 255, 255, 0.18);
+box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    
+
+
+    h2{
+        color: darkslategray;
+       
+        right: 0;
+    
+    }
+}
+
+
+   
+  
+
+    .glass{
+        
+    
+    position: absolute;
+   
+    top: 30%;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        h3{
+            
+            color: azure;
+            text-shadow: -1px 5px 3px black;
+            display: flex;
+            justify-content:end;
+            font-size:xx-large;
+        }
+
+        p{
+            font-size: x-large;
+        color: #21ebd8c4;
+        text-shadow: 0px 4px 4px black;
+        position: relative;
+       display: flex;
+       justify-content: end;
+
+
+
+        }
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Quicksand', sans-serif;
+    --colorne: #0e4b45
+}
+
+.sections {
+	position: absolute;
+    top: 5%;
+    left: 110px;
+}
+
+.wrapper {
+	position: relative;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+/*-------------------
+------Clock 01-------
+---------------------*/
+.wrapper .container-01 {
+	position: relative;
+	width: 50%;
+	min-height: 80vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	
+}
+
+.wrapper .container-01 .clock {
+	width: 350px;
+	height: 350px;
+  z-index: 1;
+	display: flex;
+	overflow: hidden;
+	justify-content: center;
+	align-items: center;
+	background: rgba(255,255,255, 0.05);
+	border: 4px solid #091921;
+	border-radius: 50%;
+	backdrop-filter: blur(15px);
+	border-top: 1px solid rgba(255,255,255, 0.2);
+	border-left: 1px solid rgba(255,255,255, 0.2);
+	box-shadow: 5px 5px rgba(0, 0, 0, 0.2);
+
+}
+.wrapper .container-01 .clock:before {
+	content: '';
+	position: absolute;
+	width: 15px;
+	height: 15px;
+	background: #fff;
+	border-radius: 50%;
+	z-index: 10;
+}
+.wrapper .container-01 .clock .hour,
+.wrapper .container-01 .clock .min,
+.wrapper .container-01 .clock .sec {
+	position: absolute;
+}	
+.wrapper .container-01 .clock .hour, .hr {
+	width: 160px;
+	height: 160px;
+}
+.wrapper .container-01 .clock .min, .mn {
+	width: 190px;
+	height: 190px;
+}
+.wrapper .container-01 .clock .sec, .sc {
+	width: 230px;
+	height: 230px;
+}
+.wrapper .container-01 .clock .hour .hr,
+.wrapper .container-01 .clock .min .mn,
+.wrapper .container-01 .clock .sec .sc {
+	display: flex;
+	justify-content:center;
+	/*align-items: center;*/
+	position: absolute;
+	border-radius: 50%;
+
+    
+}
+.wrapper .container-01 .clock .hour .hr:before {
+	content: '';
+	position: absolute;
+	width: 8px;
+	height: 80px;
+	background: #ff105e;
+	opacity: 0.8;
+	z-index: 9;
+	border-radius:6px 6px 0 0;
+}
+.wrapper .container-01 .clock .min .mn:before {
+	content: '';
+	position: absolute;
+	width: 4px;
+	height: 90px;
+	background: #fff;
+	opacity: 0.8;
+	z-index: 10;
+	border-radius:6px 6px 0 0;	
+}
+.wrapper .container-01 .clock .sec .sc:before {
+	content: '';
+	position: absolute;
+	width: 2px;
+	height: 150px;
+	background: #3498db;
+	z-index: 12;
+	border-radius:6px 6px 0 0;	
+}
+.wrapper .container-01 .clock .indicators {
+	position: absolute;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.wrapper .container-01 .clock .indicators div {
+	position: absolute;
+	width: 2px;
+	height: 5px;
+	background: #404040;
+	user-select: none;
+	cursor: none;
+	border-bottom: 1px solid rgba(255,255,255,0.05);
+	border-left: 1px solid rgba(255,255,255,0.05);
+}
+.wrapper .container-01 .clock .indicators div:nth-child(1){
+	transform: rotate(30deg) translateY(-150px);
+}
+.wrapper .container-01 .clock .indicators div:nth-child(2){
+	transform: rotate(60deg) translateY(-150px);
+}
+.wrapper .container-01 .clock .indicators div:nth-child(3):before{
+	content: '3';
+    font-weight: 700;
+    position: absolute;
+    transform: rotate(-90deg) translate(-10px, -4px);
+    font-size: 20px;
+    color: rgba(255,255,255,0.3);
+}
+.wrapper .container-01 .clock .indicators div:nth-child(3){
+	background: #3498db;
+	transform: rotate(90deg) translateY(-150px);
+}
+.wrapper .container-01 .clock .indicators div:nth-child(4){
+	transform: rotate(120deg) translateY(-150px);
+}
+.wrapper .container-01 .clock .indicators div:nth-child(5){
+	transform: rotate(150deg) translateY(-150px);
+}
+.wrapper .container-01 .clock .indicators div:nth-child(6):before{
+	content: '6';
+    font-weight: 700;
+    position: absolute;
+    transform: rotate(180deg) translate(6px, -10px);
+    font-size: 20px;
+    color: rgba(255,255,255,0.3);    
+}
+.wrapper .container-01 .clock .indicators div:nth-child(6){
+	background: #3498db;
+	transform: rotate(180deg) translateY(-150px);
+}
+.wrapper .container-01 .clock .indicators div:nth-child(7){
+	transform: rotate(210deg) translateY(-150px);
+}
+.wrapper .container-01 .clock .indicators div:nth-child(8){
+	transform: rotate(240deg) translateY(-150px);
+}
+.wrapper .container-01 .clock .indicators div:nth-child(9):before{
+	content: '9';
+    font-weight: 700;
+    position: absolute;
+    transform: rotate(90deg) translate(8px, 2px);
+    font-size: 20px;
+    color: rgba(255,255,255,0.3);
+}
+.wrapper .container-01 .clock .indicators div:nth-child(9){
+	background: #3498db;
+	transform: rotate(270deg) translateY(-150px);
+}
+.wrapper .container-01 .clock .indicators div:nth-child(10){
+	transform: rotate(300deg) translateY(-150px);
+}
+.wrapper .container-01 .clock .indicators div:nth-child(11){
+	transform: rotate(330deg) translateY(-150px);
+}
+.wrapper .container-01 .clock .indicators div:nth-child(12):before{
+	content: '12';
+    font-weight: 700;
+    position: absolute;
+    transform: rotate(0deg) translate(-8px, 10px);
+    font-size: 20px;
+    color: rgba(255,255,255,0.3);
+}
+.wrapper .container-01 .clock .indicators div:nth-child(12){
+	background: #3498db;
+	opacity: 0.5;
+	transform: rotate(360deg) translateY(-150px);
+}
+
+
+
+/*-------------------
+------Clock 02-------
+---------------------*/
+/*-------------------------
+--------RESPONSIVE--------
+--------------------------*/
+@media (max-width: 991px) {
+
+  .glass{
+       
+       position: relative;
+        top: -154px;
+        display: flex
+;
+        justify-content: center;
+        margin: 0;
+        padding: 0px;
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-content: center;
+        height: 138px;
+   
+                    h3 {
+                color: azure;
+                text-shadow: -1px 5px 3px black;
+                display: flex;
+                justify-content: end;
+                font-size: large;
+                margin: 0;
+                padding: 0;
+            }
+
+     
+                p{
+                 position: relative;
+                font-size: medium;
+                margin: 0;
+                padding: 0
+                }
+    }
+	
+	.wrapper {
+		flex-direction: column;
+    
+        
+	}
+
+    .wrapper .container-01 .clock {
+	width: 280px;
+	height: 280px;
+    }
+    .sections {
+        display: flex;
+        justify-content: center;
+      align-content: center;
+        position: absolute;
+       top:5%;
+       right: 30%;
+		
+    }
+	
+}
+
+
+.select{
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+.select select{
+    background: #ed143d00;
+    color:white;
+    height: 40px;
+    border-radius: 15%;
+    box-shadow: -1px 0px 4px 0px;
+    text-align: center;
+     padding: 5px ;
+}
+
+.select select option{
+    
+    background: #050c0cd8;
+    
+  
+}
+.select select:hover  {
+    background-color:var(--colorne);
+    cursor: pointer;
+}
+
+
+
+
+/*----------------------------------------------------------------------------------------------------------------------------
+
+time salah------------------------------------------------------------------------------
+*/
+.time-salah{
+	
+   
+    position: relative;
+    display: flex;
+    z-index: 1;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+	
+}
+
+
+.time-salah .time{
+	position: relative;
+	margin: 15px;
+    width: 30%;
+    
+    
+    text-align: center;
+    color: #252b37;
+    font-size: 24px;
+    text-transform: uppercase;
+    
+    animation: textColor 5s ease infinite;
+
+	background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
+	border-radius: 20px;
+	border:1px solid rgba(255, 255, 255, 0.664);
+	box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.788);
+
+	
+}
+.time::after {
+    position: absolute;
+    content: "";
+    top: 5vw;
+    left: 0;
+    right: 0;
+    z-index: -1;
+    height: 100%;
+    width: 100%;
+    margin: 0 auto;
+    transform: scale(0.75);
+    -webkit-filter: blur(5vw);
+    -moz-filter: blur(5vw);
+    -ms-filter: blur(5vw);
+    filter: blur(5vw);
+    background: linear-gradient(280deg, #0fffc1, black);
+    background-size: 200%, 200%;
+    animation: Glow 5s ease infinite;
+
+	
+}.time p{
+	
+    position: relative;
+
+    font-family: fantasy;
+}
+
+@keyframes Glow {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+@keyframes textColor {
+    0% {
+        color: #ecf1f5;
+    }
+    50% {
+        color: #dee7e5;
+    }
+    100% {
+        color: #eaeff1;
+    }
+}
+ /*section-guran*/
+.guran{
+    height: 50dvh;
+    margin: 15px;
+    padding: 15px;
+    background: linear-gradient(135deg, rgba(15, 15, 15, 0.1), rgba(7, 7, 7, 0));
+	
+border-radius: 20px;
+border:1px solid rgba(3, 3, 3, 0.18);
+	box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.788);
+
+    
+}
+ .section-guran {
+    margin: 20px 15px;
+    padding: 15px;
+    position: absolute;
+    right: 10%;
+    background: #0d1923;
+    color: #ebf1f5;
+    width: 50%;
+    height: 35%;
+     border-radius: 2% ;
+    direction: rtl;
+    font-style: oblique;
+    text-shadow: 1px 10px 7px black;
+    box-shadow: 4px 1px 6px 2px #003b35;
+}
+
+.section-guran h3{
+    padding: 30px;
+}
+.section-guran a {
+    text-decoration: none;
+    background: darkcyan;
+    color: #CDDC39;
+    padding: 6px;
+    border-radius: 46%;
+    border-style: solid;
+    box-shadow: 1px 1px 6px 0px;
+        position: absolute;
+    left: 70%;
+    top: 50%;
+}
+
+
+ 
+ .section-guran::before{
+    content: "";
+    background-image: url("/photo/gouran.jpg");
+background-size: cover;
+    position: absolute;
+        width: 33vh;
+    height: 35vh;
+    background-color: white;
+    border-radius: 3%;
+    top: 0;
+    left: 0;
+
+}
+
+@media (max-width: 987px) {
+    .guran{
+        height: 60dvh;
+    }
+    .section-guran {
+    margin: 15px 15px;
+        padding: 0px;
+        position: absolute;
+        right: 10%;
+        width: 75%;
+        height: 50%;
+}
+    .section-guran::before{
+        width: 100%;
+        height: 80%;
+    }
+    .section-guran h3{
+         position: relative;
+        top: 0%;
+        right: 0%;
+        background: #173d3d91;
+    }
+    
+    .section-guran a{
+        position: relative;
+         right: 40%;
+        top: 60%;
+        border-radius: 20%;
+    
+    }
+
+}
+
+
+
+
+
+
+
+/*--------------------------------------------------------------------------------*/
+
+
+/*------------------------------------------------------------------------------------*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* css gouran------------------------------------------------------*/
+.navbar-brand{
+    font-family: 'thuluth-decorated' !important;
+}
+/* Navbar Toggler */
+.hamburger {
+    cursor: pointer;
+}
+.hamburger input {
+    display: none;
+}
+.hamburger svg {
+    height: 2.2em;
+    transition: transform 600ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.line {
+    fill: none;
+    stroke: #fff;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 3;
+    transition: stroke-dasharray 600ms cubic-bezier(0.4, 0, 0.2, 1), stroke-dashoffset 600ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.line-top-bottom {
+    stroke-dasharray: 12 63;
+}
+.hamburger input:checked + svg {
+    transform: rotate(-45deg);
+}
+.hamburger input:checked + svg .line-top-bottom {
+    stroke-dasharray: 20 300;
+    stroke-dashoffset: -32.42;
+}
+/* Quran Section */
+section h3{
+    font-size: 32px;
+    color:white;
+    text-align: center;
+    left: 50%;
+    margin-top: 30px;
+    font-family: 'katibeh';
+}
+.ayat-name {
+    /* position: sticky;
+    top: 0; */
+    background-color: #fff;
+}
+audio {
+    margin-bottom: 1em;
+}
+.surahContainer{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap: wrap;
+    direction: rtl;
+    margin-bottom: 3em;
+}
+.surahContainer .surah{
+    min-height: 140px;
+    min-width: 170px;
+    box-shadow:   0 0 5px #1adba9;;
+    margin-bottom: 8px;
+    text-align: center;
+    display: grid;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: .5s ease-in-out;
+    color: white;
+    font-size: 17px;
+    margin-top: 45px;
+    border-radius: 1em 0 1em 0;
+}
+.surahContainer .surah:hover{
+    transform: scale(1.05);
+    /* background-color: #43a047; */
+    background-color:var(--colorne);
+    color: #fff;
+    transition: .5s;
+}
+/* Surah Section */
+.surah-num{
+    color: var(--colorne);
+}
+.surahNum{
+    font-size: 1.3em;
+    margin: -1.1em 0 1.2em 0;
+    font-family: 'katibeh';
+}
+.surahName{
+    font-size: 1.8em;
+    color:var(--colorne);
+    margin-bottom: 1.2em;
+    padding-top: 1em;
+}
+.surah-popup{
+    direction: rtl;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    background-color: #fff;
+    overflow-y: scroll;
+    transform: translateX(100%);
+    
+}
+.all{
+    text-align: justify;
+    font-size: 27px;
+}
+#ayats{
+    margin: 0px 0px;
+    display: inline;
+    line-height: 54px;
+    font-weight: 500;
+    color:var(--colorne);
+    transition: .3s ease-in-out;
+}
+.surah-popup.active {
+    transform: translateX(0);
+    transition: .7s all ease-in-out;
+    overflow: auto;
+}
+.surah-popup::-webkit-scrollbar{
+    width: 10px;
+    background: rgb(204, 252, 204);
+}
+.surah-popup::-webkit-scrollbar-thumb{
+    /* background: #247429; */
+    background:var(--colorne);
+    border-radius: 10px;
+    cursor: pointer;
+}
+.close-popup{
+    position: sticky;
+    top: 30px;
+    right: 20px;
+    width: 40px;
+    box-shadow: 0 0 4px rgba(0, 0, 0, .6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    color: #fff;
+    cursor: pointer;
+    /* background: #247429; */
+    background:var(--colorne);
+    border-radius: 25%;
+    z-index: 1;
+}
+#close-tafser{
+    right: 5px !important;
+}
+.surah-popup .ayat{
+    padding: 20px;
+    width: calc(100% - 40px);
+    margin-top: 20px;
+    margin-right: 20px;
+    color: #121212;
+    text-align: center;
+}
+
+.surah-popup .ayat p{
+    line-height: 2;
+    width: 100%;
+    
+}
+
+/* Scroll Btn */
+.scrollBtn{
+    direction: rtl;
+    position: fixed;
+    right: 20px;
+    bottom: 0;
+    color: white;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #43a047;
+    border-radius: 50%;
+    font-size: 20px;
+    transition: 1s bottom ease-in-out;
+    bottom: -50px;
+    cursor:pointer;
+}
+.scrollBtn.active{
+    bottom: 20px;
+}
+
+
+
+
+
+
+
+@media (max-width : 1024px) {
+    .lecture-container .right, .lecture-container .left {
+        width: 98%;
+    }
+}
+
+@media (max-width: 991.5px) {
+    .navbar-nav{
+        display: flex;
+    flex-direction: column-reverse;
+    }
+}
+
+@media (max-width: 700px){
+    .close-popup {
+        right: 0 !important;
+    }
+    .all {
+        margin-right: 10px;
+    }
+}
+    
+
+@media (max-width: 576px){
+#ayats{
+    line-height: 45px;
+}
+.label {
+    font-size: 22px !important;
+}
+
+.aya-text {
+    font-size: 24px;
+}
+}
+/*-----------------------------------------------------*/
+
+
+.footer{
+background:#124b43;
+padding:30px 0px;
+font-family: 'Play', sans-serif;
+text-align:center;
+}
+
+.footer .row{
+width:100%;
+margin:1% 0%;
+padding:0.6% 0%;
+color:gray;
+font-size:0.8em;
+}
+
+.footer .row a{
+text-decoration:none;
+color:gray;
+transition:0.5s;
+}
+
+.footer .row a:hover{
+color:#fff;
+}
+
+.footer .row ul{
+width:100%;
+}
+
+.footer .row ul li{
+display:inline-block;
+margin:0px 30px;
+}
+
+.footer .row a i{
+font-size:2em;
+margin:0% 1%;
+}
+
+@media (max-width:720px){
+.footer{
+text-align:left;
+padding:5%;
+}
+.footer .row ul li{
+display:block;
+margin:10px 0px;
+text-align:left;
+}
+.footer .row a i{
+margin:0% 3%;
+}
+}
